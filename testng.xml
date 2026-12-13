@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM POM Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="com.orangehrm.listeners.TestListener"/>
+    </listeners>
+    <test name="OrangeHRM End-to-End Flows">
+        <classes>
+            <class name="com.orangehrm.tests.LoginFlowTest"/>
+            <class name="com.orangehrm.tests.EmployeeManagementFlowTest"/>
+            <class name="com.orangehrm.tests.LogoutFlowTest"/>
+        </classes>
+    </test>
+</suite>
